@@ -1433,7 +1433,7 @@ ${locatedSpecies.length > 0 ? '<link rel="stylesheet" href="https://unpkg.com/le
   ` : ''}
   ${sectionsHTML}
   ${locatedSpecies.length > 0 ? `
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"><\/script>
   <script>
     (function(){
       var locations = ${JSON.stringify(locatedSpecies.map(s => ({ lat: s.location.lat, lng: s.location.lng })))};
@@ -1453,7 +1453,7 @@ ${locatedSpecies.length > 0 ? '<link rel="stylesheet" href="https://unpkg.com/le
         }
       });
     })();
-  </script>
+  <\/script>
   ` : ''}
 </body>
 </html>`;
